@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers — 7 Heaven Café Banur | Deals & Discounts</title>
+    <meta name="description"
+        content="Check out exclusive offers at 7 Heaven Banur. Free Gulab Jamun on orders above ₹399, free delivery, and more deals!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="offer-banner">
+        <div class="marquee"><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No
+                Minimum Order &nbsp;|&nbsp; 📞 +91 9501868925</span><span>🎁 Free Gulab Jamun (2 pcs) on orders above
+                ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order &nbsp;|&nbsp; 📞 +91 9501868925</span></div>
+    </div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <button class="cart-icon" onclick="openCart()" aria-label="Cart"><i class="fas fa-shopping-cart"></i><span
+                    class="cart-badge hidden">0</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+            <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Cart" style="display:none"><i
+                    class="fas fa-shopping-cart"></i><span class="cart-badge hidden">0</span></button>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Special <span>Offers</span></h1>
+        <p>Great food, even greater deals!</p>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="offer-hero animate-on-scroll">
+                <span class="big-emoji">🍮</span>
+                <h2>Free <span style="color:var(--accent)">Gulab Jamun</span> (2 pcs)</h2>
+                <p>On every order above <strong style="color:var(--accent);font-size:1.3rem;">₹399</strong> —
+                    automatically added to your cart!</p>
+                <a href="menu.html" class="btn btn-primary" style="margin-top:20px;"><i class="fas fa-utensils"></i>
+                    Order Now</a>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">🚚</span>
+                    <h3>Free Delivery</h3>
+                    <p>Every order is delivered free of charge — no hidden fees, no delivery surcharge. Enjoy your meal
+                        worry-free!</p>
+                </div>
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">📦</span>
+                    <h3>No Minimum Order</h3>
+                    <p>Whether it's a single chai or a full feast, we deliver it all. No minimum amount required.</p>
+                </div>
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">🍔</span>
+                    <h3>Burger Combo Deal</h3>
+                    <p>Grab any burger + fries combo starting at just ₹118. The perfect pair for a perfect evening!</p>
+                </div>
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">🥤</span>
+                    <h3>Shake & Snack</h3>
+                    <p>Pair any shake with Potato Garlic Shots or Cheese Corn Nuggets for a heavenly snack session.</p>
+                </div>
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">👨‍👩‍👧‍👦</span>
+                    <h3>Family Feast</h3>
+                    <p>Order for the whole family — mix and match from burgers, Chinese, pasta and more. Something for
+                        everyone!</p>
+                </div>
+                <div class="offer-card animate-on-scroll">
+                    <span class="offer-icon">📱</span>
+                    <h3>WhatsApp Ordering</h3>
+                    <p>Skip the hassle — place your order directly via WhatsApp. Fast, easy, and no app download needed.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2><button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span class="total-amount">₹0</span></div>
+            <div class="customer-fields"><input type="text" id="customerName" placeholder="Your Name"><input type="text"
+                    id="customerAddress" placeholder="Delivery Address"></div><button class="place-order-btn"
+                onclick="placeOrder()"><i class="fab fa-whatsapp"></i> Place Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>7 Heaven</h4>
+                    <p>Premium café in Banur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                        href="about.html">About Us</a><a href="reviews.html">Reviews</a><a
+                        href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+                    <p><i class="fas fa-phone"></i> +91 9501868925</p>
+                    <div class="footer-social"><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs"
+                            target="_blank"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919501868925"
+                            target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+        </div>
+    </footer>
+    <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"><i
+            class="fab fa-whatsapp"></i></a>
+    <script src="app.js"></script>
+    <style>
+        @media(max-width:768px) {
+            #mobileCartBtn {
+                display: flex !important
+            }
+        }
+    </style>
+</body>
+
+</html>

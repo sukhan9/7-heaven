@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — 7 Heaven Café Banur | Get in Touch</title>
+    <meta name="description"
+        content="Contact 7 Heaven Banur. Visit us at Shop no.7 Housefed, Banur or call +91 9501868925. Free delivery!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="offer-banner">
+        <div class="marquee"><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery
+                &nbsp;|&nbsp; 📞 +91 9501868925</span><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399!
+                &nbsp;|&nbsp; 🚚 Free Delivery &nbsp;|&nbsp; 📞 +91 9501868925</span></div>
+    </div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <button class="cart-icon" onclick="openCart()" aria-label="Cart"><i class="fas fa-shopping-cart"></i><span
+                    class="cart-badge hidden">0</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+            <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Cart" style="display:none"><i
+                    class="fas fa-shopping-cart"></i><span class="cart-badge hidden">0</span></button>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Get in <span>Touch</span></h1>
+        <p>We'd love to hear from you!</p>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Cards -->
+                <div class="contact-info-cards">
+                    <div class="contact-card animate-on-scroll">
+                        <div class="c-icon">📍</div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Shop no.7 Housefed, Banur<br>Mohali, Punjab</p>
+                        </div>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="c-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+919501868925" style="color:var(--accent);">+91 9501868925</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="c-icon"><i class="fab fa-whatsapp" style="color:#25d366;"></i></div>
+                        <div>
+                            <h4>WhatsApp Order</h4>
+                            <p><a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" target="_blank"
+                                    style="color:var(--accent);">Chat with us</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="c-icon"><i class="fab fa-instagram" style="color:#e1306c;"></i></div>
+                        <div>
+                            <h4>Follow Us</h4>
+                            <p><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs" target="_blank"
+                                    style="color:var(--accent);">@7heaven_banur</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="c-icon">🕐</div>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon – Sun: 11 AM – 11 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form animate-on-scroll">
+                    <h3>Send us a <span style="color:var(--accent);">Message</span></h3>
+                    <div class="form-group">
+                        <label for="cName">Your Name</label>
+                        <input type="text" id="cName" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="cPhone">Phone Number</label>
+                        <input type="tel" id="cPhone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="cMessage">Message</label>
+                        <textarea id="cMessage" placeholder="Type your message..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;" onclick="sendContactMsg()"><i
+                            class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-wrap animate-on-scroll" style="margin-top:48px;">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13738.930437468947!2d76.78!3d30.56!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390feb0b1e5e6a7d%3A0x7e6f4f0e5a6e0f0a!2sBanur%2C%20Punjab!5e0!3m2!1sen!2sin!4v1700000000000"
+                    allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="7 Heaven Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2><button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span class="total-amount">₹0</span></div>
+            <div class="customer-fields"><input type="text" id="customerName" placeholder="Your Name"><input type="text"
+                    id="customerAddress" placeholder="Delivery Address"></div><button class="place-order-btn"
+                onclick="placeOrder()"><i class="fab fa-whatsapp"></i> Place Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>7 Heaven</h4>
+                    <p>Premium café in Banur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                        href="about.html">About Us</a><a href="reviews.html">Reviews</a><a
+                        href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+                    <p><i class="fas fa-phone"></i> +91 9501868925</p>
+                    <div class="footer-social"><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs"
+                            target="_blank"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919501868925"
+                            target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+        </div>
+    </footer>
+    <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"><i
+            class="fab fa-whatsapp"></i></a>
+
+    <script src="app.js"></script>
+    <script>
+        function sendContactMsg() {
+            const n = document.getElementById('cName').value.trim();
+            const p = document.getElementById('cPhone').value.trim();
+            const m = document.getElementById('cMessage').value.trim();
+            if (!n || !m) { showToast('Please fill in your name and message'); return; }
+            const msg = encodeURIComponent(`Hi 7 Heaven! 👋\n\nName: ${n}\nPhone: ${p}\nMessage: ${m}`);
+            window.open(`https://wa.me/919501868925?text=${msg}`, '_blank');
+        }
+    </script>
+    <style>
+        @media(max-width:768px) {
+            #mobileCartBtn {
+                display: flex !important
+            }
+        }
+    </style>
+</body>
+
+</html>

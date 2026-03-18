@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — 7 Heaven Café Banur</title>
+    <meta name="description"
+        content="Learn about 7 Heaven — Banur's favourite café. Our story, values, and commitment to serving the best food.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="offer-banner">
+        <div class="marquee"><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery
+                &nbsp;|&nbsp; 📞 +91 9501868925</span><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399!
+                &nbsp;|&nbsp; 🚚 Free Delivery &nbsp;|&nbsp; 📞 +91 9501868925</span></div>
+    </div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <button class="cart-icon" onclick="openCart()" aria-label="Cart"><i class="fas fa-shopping-cart"></i><span
+                    class="cart-badge hidden">0</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+            <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Cart" style="display:none"><i
+                    class="fas fa-shopping-cart"></i><span class="cart-badge hidden">0</span></button>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>About <span>Us</span></h1>
+        <p>The story behind your favourite café</p>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="about-story animate-on-scroll">
+                <div class="story-img">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80"
+                        alt="7 Heaven Café Interior" loading="lazy">
+                </div>
+                <div class="story-text">
+                    <h2>Welcome to <span>7 Heaven</span></h2>
+                    <p>Nestled in the heart of Banur, 7 Heaven is more than just a café — it's an experience. Since our
+                        opening, we've been on a mission to bring premium, restaurant-quality food to our community at
+                        prices that make every visit a joy.</p>
+                    <p>From our signature burgers and sizzling Chinese to our creamy shakes and irresistible desserts,
+                        every dish is crafted with fresh ingredients and a whole lot of love. We believe great food
+                        should be accessible to everyone — that's why we offer free delivery with no minimum order.</p>
+                    <p>Whether you're a student grabbing a quick bite, a couple on a date night, or a family looking for
+                        a hearty meal, 7 Heaven is your destination. Come for the food, stay for the vibe.</p>
+                </div>
+            </div>
+
+            <!-- Our Values -->
+            <div style="margin-top:80px;">
+                <h2 class="section-title animate-on-scroll">Our <span>Values</span></h2>
+                <p class="section-subtitle animate-on-scroll">What makes us different</p>
+                <div class="features-grid">
+                    <div class="feature-card animate-on-scroll">
+                        <div class="icon">✨</div>
+                        <h3>Quality First</h3>
+                        <p>We never compromise on the quality of our ingredients. Fresh produce, premium cheese, and
+                            handcrafted sauces go into every dish.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll">
+                        <div class="icon">🌿</div>
+                        <h3>Freshly Prepared</h3>
+                        <p>Nothing sits on a shelf. Every order is made fresh from scratch, ensuring you get the best
+                            taste every single time.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll">
+                        <div class="icon">💰</div>
+                        <h3>Affordable Prices</h3>
+                        <p>Great food doesn't have to burn a hole in your pocket. We keep our prices student-friendly
+                            without cutting corners.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-row animate-on-scroll">
+                <div class="stat-card">
+                    <div class="stat-num" id="stat1">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" id="stat2">0</div>
+                    <div class="stat-label">Menu Items</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" id="stat3">0</div>
+                    <div class="stat-label">5-Star Reviews</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" id="stat4">0</div>
+                    <div class="stat-label">Orders Delivered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2><button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span class="total-amount">₹0</span></div>
+            <div class="customer-fields"><input type="text" id="customerName" placeholder="Your Name"><input type="text"
+                    id="customerAddress" placeholder="Delivery Address"></div><button class="place-order-btn"
+                onclick="placeOrder()"><i class="fab fa-whatsapp"></i> Place Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>7 Heaven</h4>
+                    <p>Premium café in Banur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                        href="about.html">About Us</a><a href="reviews.html">Reviews</a><a
+                        href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+                    <p><i class="fas fa-phone"></i> +91 9501868925</p>
+                    <div class="footer-social"><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs"
+                            target="_blank"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919501868925"
+                            target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+        </div>
+    </footer>
+    <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"><i
+            class="fab fa-whatsapp"></i></a>
+    <script src="app.js"></script>
+    <script>
+        // Counter animation
+        function animateCounters() {
+            const targets = [{ el: 'stat1', val: 2500 }, { el: 'stat2', val: 50 }, { el: 'stat3', val: 300 }, { el: 'stat4', val: 5000 }];
+            targets.forEach(t => {
+                const el = document.getElementById(t.el); if (!el) return;
+                let cur = 0; const step = Math.ceil(t.val / 60);
+                const timer = setInterval(() => { cur += step; if (cur >= t.val) { cur = t.val; clearInterval(timer); } el.textContent = cur.toLocaleString() + '+'; }, 30);
+            });
+        }
+        const statsRow = document.querySelector('.stats-row');
+        if (statsRow) { const obs = new IntersectionObserver(e => { if (e[0].isIntersecting) { animateCounters(); obs.disconnect(); } }, { threshold: .3 }); obs.observe(statsRow); }
+    </script>
+    <style>
+        @media(max-width:768px) {
+            #mobileCartBtn {
+                display: flex !important
+            }
+        }
+    </style>
+</body>
+
+</html>

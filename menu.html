@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — 7 Heaven Café Banur | Burgers, Chinese, Shakes</title>
+    <meta name="description"
+        content="Explore the full menu at 7 Heaven Banur. Burgers from ₹49, Chinese, Pasta, Shakes, Desserts & more. Free delivery!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Offer Banner -->
+    <div class="offer-banner">
+        <div class="marquee"><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No
+                Minimum Order &nbsp;|&nbsp; 📞 +91 9501868925</span><span>🎁 Free Gulab Jamun (2 pcs) on orders above
+                ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order &nbsp;|&nbsp; 📞 +91 9501868925</span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <button class="cart-icon" onclick="openCart()" aria-label="Cart"><i class="fas fa-shopping-cart"></i><span
+                    class="cart-badge hidden">0</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+            <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Cart" style="display:none"><i
+                    class="fas fa-shopping-cart"></i><span class="cart-badge hidden">0</span></button>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Our <span>Menu</span></h1>
+        <p>Freshly prepared with love — pick your favourites!</p>
+    </div>
+
+    <section class="section" style="padding-top:20px;">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterMenu('all',this)">All</button>
+                <button class="filter-btn" onclick="filterMenu('burgers',this)">🍔 Burgers</button>
+                <button class="filter-btn" onclick="filterMenu('fries',this)">🍟 Fries</button>
+                <button class="filter-btn" onclick="filterMenu('chinese',this)">🥡 Chinese</button>
+                <button class="filter-btn" onclick="filterMenu('wraps',this)">🌯 Wraps</button>
+                <button class="filter-btn" onclick="filterMenu('pasta',this)">🍝 Pasta</button>
+                <button class="filter-btn" onclick="filterMenu('sandwich',this)">🥪 Sandwich</button>
+                <button class="filter-btn" onclick="filterMenu('maggi',this)">🍜 Maggi</button>
+                <button class="filter-btn" onclick="filterMenu('shakes',this)">🥤 Shakes</button>
+                <button class="filter-btn" onclick="filterMenu('beverages',this)">☕ Beverages</button>
+                <button class="filter-btn" onclick="filterMenu('desserts',this)">🍮 Desserts</button>
+                <button class="filter-btn" onclick="filterMenu('special',this)">⭐ Special</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2><button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span class="total-amount">₹0</span></div>
+            <div class="customer-fields"><input type="text" id="customerName" placeholder="Your Name"><input type="text"
+                    id="customerAddress" placeholder="Delivery Address"></div>
+            <button class="place-order-btn" onclick="placeOrder()"><i class="fab fa-whatsapp"></i> Place Order via
+                WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>7 Heaven</h4>
+                    <p>Premium café in Banur serving the best burgers, Chinese, shakes & more.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                        href="about.html">About Us</a><a href="reviews.html">Reviews</a><a
+                        href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+                    <p><i class="fas fa-phone"></i> +91 9501868925</p>
+                    <div class="footer-social"><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs"
+                            target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a
+                            href="https://wa.me/919501868925" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"
+        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="app.js"></script>
+    <script>
+        // Menu data
+        const menuItems = [
+            // Burgers
+            { id: 'b1', name: 'Aloo Tikki Burger', price: 49, cat: 'burgers', img: 'images/Aloo Tikki Burger.jpg' },
+            { id: 'b2', name: 'Veggie Burger', price: 59, cat: 'burgers', img: 'images/Veggie Burger.jpg' },
+            { id: 'b3', name: 'Korean Burger', price: 69, cat: 'burgers', img: 'images/Korean Burger.jpg' },
+            { id: 'b4', name: 'Cheese Burger', price: 79, cat: 'burgers', img: 'images/Cheese Burger.jpg' },
+            { id: 'b5', name: 'Crunchy Burger', price: 89, cat: 'burgers', img: 'images/Crunchy Burger.png' },
+            { id: 'b6', name: 'Paneer Burger', price: 99, cat: 'burgers', img: 'images/Paneer Burger.jpg' },
+            { id: 'b7', name: 'Maharaja Burger', price: 109, cat: 'burgers', img: 'images/Maharaja Burger.jpg' },
+            // Fries
+            { id: 'f1', name: 'Salted Fries (M)', price: 69, cat: 'fries', img: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80' },
+            { id: 'f2', name: 'Salted Fries (L)', price: 89, cat: 'fries', img: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80' },
+            { id: 'f3', name: 'Peri Peri Fries (M)', price: 79, cat: 'fries', img: 'images/Peri Peri Fries (M).jpg' },
+            { id: 'f4', name: 'Peri Peri Fries (L)', price: 99, cat: 'fries', img: 'images/Peri Peri Fries (L).jpg' },
+            { id: 'f5', name: 'Cheesy Fries (M)', price: 89, cat: 'fries', img: 'images/Cheesy Fries (M).jpg' },
+            { id: 'f6', name: 'Cheesy Fries (L)', price: 109, cat: 'fries', img: 'images/Cheesy Fries (L).jpg' },
+            // Chinese
+            { id: 'c1', name: 'Spring Roll', price: 59, cat: 'chinese', img: 'images/Spring Roll.jpg' },
+            { id: 'c2', name: 'KFC Spring Roll', price: 79, cat: 'chinese', img: 'images/KFC Spring Roll.jpg' },
+            { id: 'c3', name: 'Sweet Corn', price: 79, cat: 'chinese', img: 'images/Sweet Corn.jpg' },
+            { id: 'c4', name: 'Crispy Corn', price: 109, cat: 'chinese', img: 'images/Crispy Corn.jpg' },
+            { id: 'c5', name: 'Noodles', price: 99, cat: 'chinese', img: 'images/Noodles.jpg' },
+            { id: 'c6', name: 'Schezwan Noodles', price: 119, cat: 'chinese', img: 'images/Schezwan Noodles.jpg' },
+            { id: 'c7', name: 'Fried Rice', price: 99, cat: 'chinese', img: 'images/Fried Rice.jpg' },
+            { id: 'c8', name: 'Schezwan Rice', price: 119, cat: 'chinese', img: 'images/Schezwan Rice.jpg' },
+            { id: 'c9', name: 'Cheese Chilli', price: 169, cat: 'chinese', img: 'images/Cheese Chilli.jpg' },
+            // Wraps
+            { id: 'w1', name: 'Veg Wrap', price: 89, cat: 'wraps', img: 'images/Veg Wrap.jpg' },
+            { id: 'w2', name: 'Cheese Wrap', price: 109, cat: 'wraps', img: 'images/Cheese Wrap.jpg' },
+            { id: 'w3', name: 'Peri Peri Paneer Wrap', price: 119, cat: 'wraps', img: 'images/Peri Peri Paneer Wrap.jpg' },
+            { id: 'w4', name: 'BBQ Tandoori Paneer Wrap', price: 139, cat: 'wraps', img: 'images/BBQ Tandoori Paneer Wrap.jpg' },
+            // Pasta
+            { id: 'p1', name: 'White Sauce Pasta', price: 119, cat: 'pasta', img: 'images/White Sauce Pasta.jpg' },
+            { id: 'p2', name: 'Mix Sauce Pasta', price: 129, cat: 'pasta', img: 'images/Mix Sauce Pasta.jpg' },
+            { id: 'p3', name: 'Makhni Sauce Pasta', price: 139, cat: 'pasta', img: 'images/Makhni Sauce Pasta.jpg' },
+            // Sandwich
+            { id: 's1', name: 'Mix Grilled Sandwich', price: 89, cat: 'sandwich', img: 'images/Mix Grilled Sandwich.jpg' },
+            { id: 's2', name: 'Cheese Pull Sandwich', price: 119, cat: 'sandwich', img: 'images/Cheese Pull Sandwich.jpg' },
+            { id: 's3', name: 'Paneer Tikka Sandwich', price: 129, cat: 'sandwich', img: 'images/Paneer Tikka Sandwich.jpg' },
+            // Maggi
+            { id: 'm1', name: 'Veggie Maggi', price: 69, cat: 'maggi', img: 'images/Veggie Maggi.jpg' },
+            { id: 'm2', name: 'Cheese Butter Corn Maggi', price: 79, cat: 'maggi', img: 'images/Cheese Butter Corn Maggi.jpg' },
+            { id: 'm3', name: 'Double Masala Maggi', price: 79, cat: 'maggi', img: 'images/Double Masala Maggi.jpg' },
+            // Shakes
+            { id: 'sh1', name: 'Vanilla Shake', price: 59, cat: 'shakes', img: 'images/Vanilla Shake.jpg' },
+            { id: 'sh2', name: 'Butterscotch Shake', price: 69, cat: 'shakes', img: 'images/Butterscotch Shake.jpg' },
+            { id: 'sh3', name: 'Strawberry Shake', price: 69, cat: 'shakes', img: 'images/Strawberry Shake.jpg' },
+            { id: 'sh4', name: 'Hazelnut Shake', price: 79, cat: 'shakes', img: 'images/Hazelnut Shake.jpg' },
+            { id: 'sh5', name: 'Chocolate Cookie Shake', price: 79, cat: 'shakes', img: 'images/Chocolate Cookie Shake.jpg' },
+            { id: 'sh6', name: 'KitKat Shake', price: 89, cat: 'shakes', img: 'images/KitKat Shake.jpg' },
+            { id: 'sh7', name: 'Oreo Shake', price: 89, cat: 'shakes', img: 'images/Chocolate Cookie Shake.jpg' },
+            // Beverages
+            { id: 'bv1', name: 'Chai', price: 29, cat: 'beverages', img: 'images/Chai.jpg' },
+            { id: 'bv2', name: 'Hot Coffee', price: 39, cat: 'beverages', img: 'images/Hot Coffee.jpg' },
+            { id: 'bv3', name: 'Cold Coffee', price: 69, cat: 'beverages', img: 'images/Cold Coffee.jpg' },
+            { id: 'bv4', name: 'Virgin Mojito', price: 69, cat: 'beverages', img: 'images/Virgin Mojito.jpg' },
+            { id: 'bv5', name: 'Blueberry Mojito', price: 69, cat: 'beverages', img: 'images/Blueberry Mojito.jpg' },
+            { id: 'bv6', name: 'Cold Drink', price: 'MRP', cat: 'beverages', img: 'images/Cold Drink.jpg' },
+            // Desserts
+            { id: 'd1', name: 'Hot Gulab Jamun (2 pcs)', price: 39, cat: 'desserts', img: 'images/Hot Gulab Jamun (2 pcs).jpg' },
+            { id: 'd2', name: 'Kheer', price: 39, cat: 'desserts', img: 'images/Kheer.jpg' },
+            { id: 'd3', name: 'Brownie', price: 59, cat: 'desserts', img: 'images/Brownie.jpg' },
+            // Special
+            { id: 'sp1', name: 'Potato Garlic Shots', price: 69, cat: 'special', img: 'images/Potato Garlic Shots.jpg' },
+            { id: 'sp2', name: 'Cheese Corn Nuggets', price: 69, cat: 'special', img: 'images/Cheese Corn Nuggets.jpg' },
+            { id: 'sp3', name: 'Paneer Fingers', price: 119, cat: 'special', img: 'images/Paneer Fingers.jpg' },
+        ];
+
+        // Render menu
+        const grid = document.getElementById('menuGrid');
+        menuItems.forEach(item => {
+            const priceDisplay = item.price === 'MRP' ? 'MRP' : `₹${item.price}`;
+            const isDisabled = item.price === 'MRP';
+            grid.innerHTML += `
+        <div class="menu-card animate-on-scroll" data-category="${item.cat}" data-item-id="${item.id}">
+          <div class="card-img-wrap"><img src="${item.img}" alt="${item.name}" loading="lazy"></div>
+          <div class="card-body">
+            <h3>${item.name}</h3>
+            <p class="price">${priceDisplay}</p>
+            <div class="card-actions">
+              <div class="qty-selector">
+                <button onclick="changeQty(this,-1)">−</button>
+                <input type="text" class="qty-val" value="1" readonly>
+                <button onclick="changeQty(this,1)">+</button>
+              </div>
+              ${isDisabled ? '<span style="color:var(--text-dim);font-size:.8rem;">At store price</span>' : `<button class="add-cart-btn" onclick="addToCart('${item.id}','${item.name}',${item.price})"><i class="fas fa-cart-plus"></i> Add</button>`}
+            </div>
+          </div>
+        </div>`;
+        });
+        // re-init scroll animations for dynamically added cards
+        if (typeof initScrollAnimations === 'function') initScrollAnimations();
+    </script>
+    <style>
+        @media(max-width:768px) {
+            #mobileCartBtn {
+                display: flex !important
+            }
+        }
+    </style>
+</body>
+
+</html>

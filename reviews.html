@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews — 7 Heaven Café Banur | Customer Testimonials</title>
+    <meta name="description"
+        content="See what our customers say about 7 Heaven Banur. Read real reviews from happy food lovers!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="offer-banner">
+        <div class="marquee"><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery
+                &nbsp;|&nbsp; 📞 +91 9501868925</span><span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399!
+                &nbsp;|&nbsp; 🚚 Free Delivery &nbsp;|&nbsp; 📞 +91 9501868925</span></div>
+    </div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <button class="cart-icon" onclick="openCart()" aria-label="Cart"><i class="fas fa-shopping-cart"></i><span
+                    class="cart-badge hidden">0</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+            <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Cart" style="display:none"><i
+                    class="fas fa-shopping-cart"></i><span class="cart-badge hidden">0</span></button>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Customer <span>Reviews</span></h1>
+        <p>Don't just take our word for it!</p>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <!-- Average Rating -->
+            <div class="reviews-summary animate-on-scroll">
+                <div class="avg-rating">4.8</div>
+                <div class="stars">★★★★★</div>
+                <p class="total-reviews">Based on 300+ Reviews</p>
+            </div>
+
+            <!-- Testimonial Slider -->
+            <div class="testimonial-slider animate-on-scroll">
+                <div class="testimonial-track">
+                    <div class="testimonial-slide">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Best burgers I've ever had in Banur! The Maharaja Burger is absolutely loaded and the
+                            flavour is out of this world. 7 Heaven is now my go-to spot every weekend."</p>
+                        <span class="reviewer">— Arjun Sharma</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"The Oreo Shake is heavenly! Thick, creamy, and perfectly blended. Plus the free delivery
+                            with no minimum order is such a great deal. Highly recommend!"</p>
+                        <span class="reviewer">— Priya Kaur</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Ordered Schezwan Noodles and Cheese Chilli for a house party — everyone loved it! The food
+                            arrived hot and fresh. Will definitely order again."</p>
+                        <span class="reviewer">— Rohit Verma</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="review-stars">★★★★☆</div>
+                        <p>"Amazing pasta and the free Gulab Jamun on orders above 399 is the cherry on top. The staff
+                            is very friendly too. 7 Heaven never disappoints!"</p>
+                        <span class="reviewer">— Simran Gill</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"We order from 7 Heaven almost every other day. The Paneer Tikka Sandwich and Cold Coffee
+                            combo is our family's favourite. Best café in Banur, period!"</p>
+                        <span class="reviewer">— Harpreet Singh</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn" onclick="sliderPrev()"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots">
+                    <button class="slider-dot active"></button>
+                    <button class="slider-dot"></button>
+                    <button class="slider-dot"></button>
+                    <button class="slider-dot"></button>
+                    <button class="slider-dot"></button>
+                </div>
+                <button class="slider-btn" onclick="sliderNext()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <!-- Review Cards Grid -->
+            <div style="margin-top:60px;">
+                <h2 class="section-title animate-on-scroll">What People <span>Say</span></h2>
+                <div class="features-grid" style="margin-top:32px;">
+                    <div class="feature-card animate-on-scroll" style="text-align:left;">
+                        <div style="color:var(--accent);margin-bottom:8px;">★★★★★</div>
+                        <p style="font-style:italic;color:var(--text-muted);margin-bottom:12px;">"Cheese Pull Sandwich
+                            is insane! So much cheese 🤤"</p>
+                        <strong>— Navjot K.</strong>
+                    </div>
+                    <div class="feature-card animate-on-scroll" style="text-align:left;">
+                        <div style="color:var(--accent);margin-bottom:8px;">★★★★★</div>
+                        <p style="font-style:italic;color:var(--text-muted);margin-bottom:12px;">"Fast delivery and the
+                            food tastes amazing every time."</p>
+                        <strong>— Ritu M.</strong>
+                    </div>
+                    <div class="feature-card animate-on-scroll" style="text-align:left;">
+                        <div style="color:var(--accent);margin-bottom:8px;">★★★★★</div>
+                        <p style="font-style:italic;color:var(--text-muted);margin-bottom:12px;">"Best Chinese in Banur.
+                            The Crispy Corn is addictive!"</p>
+                        <strong>— Aman D.</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2><button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span class="total-amount">₹0</span></div>
+            <div class="customer-fields"><input type="text" id="customerName" placeholder="Your Name"><input type="text"
+                    id="customerAddress" placeholder="Delivery Address"></div><button class="place-order-btn"
+                onclick="placeOrder()"><i class="fab fa-whatsapp"></i> Place Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>7 Heaven</h4>
+                    <p>Premium café in Banur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4><a href="menu.html">Menu</a><a href="offers.html">Offers</a><a
+                        href="about.html">About Us</a><a href="reviews.html">Reviews</a><a
+                        href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+                    <p><i class="fas fa-phone"></i> +91 9501868925</p>
+                    <div class="footer-social"><a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs"
+                            target="_blank"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919501868925"
+                            target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+        </div>
+    </footer>
+    <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"><i
+            class="fab fa-whatsapp"></i></a>
+    <script src="app.js"></script>
+    <style>
+        @media(max-width:768px) {
+            #mobileCartBtn {
+                display: flex !important
+            }
+        }
+    </style>
+</body>
+
+</html>

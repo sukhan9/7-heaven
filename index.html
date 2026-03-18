@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7 Heaven — Best Café in Banur | Burgers, Chinese, Shakes & More</title>
+  <meta name="description"
+    content="7 Heaven Café Banur — Premium burgers, Chinese, pasta, shakes & desserts. Free delivery, no minimum order. Order now on WhatsApp!">
+  <meta name="keywords"
+    content="Best Cafe in Banur, Best Burgers in Banur Mohali, Chinese Food in Banur Punjab, 7 Heaven Cafe Banur">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="7 Heaven — Best Café in Banur">
+  <meta property="og:description"
+    content="Premium burgers, Chinese, pasta, shakes & desserts. Free delivery. Order on WhatsApp!">
+  <meta property="og:type" content="restaurant">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Restaurant",
+    "name":"7 Heaven",
+    "description":"Premium café serving burgers, Chinese, pasta, shakes & desserts in Banur, Mohali, Punjab.",
+    "address":{"@type":"PostalAddress","streetAddress":"Shop no.7 Housefed, Banur","addressLocality":"Banur","addressRegion":"Punjab","addressCountry":"IN"},
+    "telephone":"+919501868925",
+    "servesCuisine":["Burgers","Chinese","Italian","Beverages","Desserts"],
+    "priceRange":"₹29 – ₹169",
+    "url":"",
+    "sameAs":["https://www.instagram.com/7heaven_banur"]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Offer Banner -->
+  <div class="offer-banner">
+    <div class="marquee">
+      <span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order
+        &nbsp;|&nbsp; 📞 Order Now: +91 9501868925 &nbsp;|&nbsp; 🎁 Free Gulab Jamun (2 pcs) on orders above ₹399!
+        &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order &nbsp;|&nbsp; 📞 Order Now: +91 9501868925</span>
+      <span>🎁 Free Gulab Jamun (2 pcs) on orders above ₹399! &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order
+        &nbsp;|&nbsp; 📞 Order Now: +91 9501868925 &nbsp;|&nbsp; 🎁 Free Gulab Jamun (2 pcs) on orders above ₹399!
+        &nbsp;|&nbsp; 🚚 Free Delivery — No Minimum Order &nbsp;|&nbsp; 📞 Order Now: +91 9501868925</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">7 HEAVEN<small>EAT • REPEAT • HEAVEN'S TREAT</small></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <button class="cart-icon" onclick="openCart()" aria-label="Open cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge hidden">0</span>
+      </button>
+    </div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <button class="cart-icon" id="mobileCartBtn" onclick="openCart()" aria-label="Open cart" style="display:none">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge hidden">0</span>
+      </button>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image:url('images/Crunchy Burger.png');"></div>
+    <div class="hero-content animate-on-scroll">
+      <h1><span>7</span> HEAVEN</h1>
+      <p class="tagline">EAT • REPEAT • HEAVEN'S TREAT</p>
+      <div class="hero-btns">
+        <a href="menu.html" class="btn btn-primary"><i class="fas fa-utensils"></i> View Menu</a>
+        <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!%20I%27d%20like%20to%20place%20an%20order."
+          target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Items -->
+  <section class="section" id="popular">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Our <span>Popular</span> Picks</h2>
+      <p class="section-subtitle animate-on-scroll">Hand-picked favourites loved by Banur!</p>
+      <div class="food-grid">
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Maharaja Burger.jpg" alt="Maharaja Burger" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Maharaja Burger</h3>
+            <p class="price">₹109</p>
+          </div>
+        </div>
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Cheesy Fries (M).jpg" alt="Cheesy Fries" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Cheesy Fries</h3>
+            <p class="price">₹89 / ₹109</p>
+          </div>
+        </div>
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Noodles.jpg" alt="Schezwan Noodles" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Schezwan Noodles</h3>
+            <p class="price">₹119</p>
+          </div>
+        </div>
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Chocolate Cookie Shake.jpg" alt="Oreo Shake" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Oreo Shake</h3>
+            <p class="price">₹89</p>
+          </div>
+        </div>
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Paneer Tikka Sandwich.jpg" alt="Paneer Tikka Sandwich" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Paneer Tikka Sandwich</h3>
+            <p class="price">₹129</p>
+          </div>
+        </div>
+
+        <div class="food-card animate-on-scroll">
+          <div class="card-img-wrap">
+            <img src="images/Brownie.jpg" alt="Brownie" class="card-img" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Brownie</h3>
+            <p class="price">₹59</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" style="background:var(--bg-card-alt);">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Why <span>Choose</span> Us</h2>
+      <p class="section-subtitle animate-on-scroll">Quality food, unbeatable service.</p>
+      <div class="features-grid">
+        <div class="feature-card animate-on-scroll">
+          <div class="icon">🚚</div>
+          <h3>Free Delivery</h3>
+          <p>Get your favourites delivered to your door at no extra cost.</p>
+        </div>
+        <div class="feature-card animate-on-scroll">
+          <div class="icon">📦</div>
+          <h3>No Minimum Order</h3>
+          <p>Order as little or as much as you like — no restrictions.</p>
+        </div>
+        <div class="feature-card animate-on-scroll">
+          <div class="icon">🍔</div>
+          <h3>Freshly Made</h3>
+          <p>Every dish is prepared fresh to order with premium ingredients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h2>🛒 Your Cart</h2>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="free-gulab hidden">🎁 Free Gulab Jamun (2 pcs) Added!</div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total</span>
+        <span class="total-amount">₹0</span>
+      </div>
+      <div class="customer-fields">
+        <input type="text" id="customerName" placeholder="Your Name">
+        <input type="text" id="customerAddress" placeholder="Delivery Address">
+      </div>
+      <button class="place-order-btn" onclick="placeOrder()">
+        <i class="fab fa-whatsapp"></i> Place Order via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>7 Heaven</h4>
+          <p>Premium café serving the best burgers, Chinese, shakes & more in Banur.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="menu.html">Menu</a>
+          <a href="offers.html">Offers</a>
+          <a href="about.html">About Us</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Shop no.7 Housefed, Banur</p>
+          <p><i class="fas fa-phone"></i> +91 9501868925</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/7heaven_banur?igsh=N2FjeHd0YTFoZWRs" target="_blank"
+              aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919501868925" target="_blank" aria-label="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 7 Heaven. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919501868925?text=Hi%207%20Heaven!" class="whatsapp-float" target="_blank"
+    aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <script src="app.js"></script>
+  <!-- Mobile cart icon visibility -->
+  <style>
+    @media(max-width:768px) {
+      #mobileCartBtn {
+        display: flex !important
+      }
+    }
+  </style>
+</body>
+
+</html>
