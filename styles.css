@@ -457,7 +457,8 @@ input, textarea, select { font-family:var(--font); }
   top:0; right:-420px;
   width:400px;
   max-width:90vw;
-  height:100vh;
+  height:100vh; /* Fallback for browsers that do not support dvh */
+  height:100dvh;
   background:var(--bg-card);
   z-index:2001;
   display:flex;
@@ -535,7 +536,7 @@ input, textarea, select { font-family:var(--font); }
 .free-gulab.hidden { display:none; }
 
 .cart-footer {
-  padding:20px 24px;
+  padding:20px 24px calc(40px + env(safe-area-inset-bottom, 20px));
   border-top:1px solid var(--border);
 }
 .cart-footer .total-row {
@@ -565,11 +566,12 @@ input, textarea, select { font-family:var(--font); }
 
 .place-order-btn {
   width:100%;
-  padding:14px;
+  padding:16px;
+  margin-bottom: 20px; /* extra space at the bottom to avoid mobile toolbar */
   border-radius:50px;
   background:var(--success);
   color:#fff;
-  font-size:1rem;
+  font-size:1.1rem;
   font-weight:700;
   transition:var(--transition);
   display:flex;
